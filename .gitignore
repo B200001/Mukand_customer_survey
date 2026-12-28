@@ -1,0 +1,5 @@
+# Exclude internal reference documents and Office lock files
+*.xlsx
+*.xls
+*.pdf
+~$*
